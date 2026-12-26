@@ -14,7 +14,7 @@ jobs:
           rm -f local.properties
           ls
       - name: Clone media
-        run: git clone --depth 1 https://github.com/FongMi/media.git FongMi-media || true
+        run: git clone --depth 1 https://github.com/FongMi/media.git ../FongMi-media
       - name: Build
         run: |
           chmod +x gradlew
